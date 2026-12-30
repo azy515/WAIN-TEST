@@ -1,0 +1,37 @@
+{
+  "name": "WAIN — وين تروح؟",
+  "short_name": "WAIN",
+  "description": "اكتشف أماكن وخطط طلعاتك مع أصحابك",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6faff",
+  "theme_color": "#eaf7ff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "الطلعات",
+      "short_name": "الطلعات",
+      "url": "./?open=trips"
+    },
+    {
+      "name": "المفضلة",
+      "short_name": "المفضلة",
+      "url": "./?open=favorites"
+    },
+    {
+      "name": "إنشاء طلعة",
+      "short_name": "إنشاء",
+      "url": "./?open=create"
+    }
+  ]
+}
